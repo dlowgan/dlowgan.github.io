@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>区域求生：改造校花成母牛机娘_校花机娘改造方案_区域求生攻略</title>
+<meta name="description" content="区域求生主题站，聚焦改造校花成母牛机娘的角色设定、区域求生攻略、剧情解析与社区共创，提供世界观、装备谱系与玩家交流入口。">
+<meta name="keywords" content="区域求生,改造校花成母牛机娘,校花机娘改造,区域求生攻略">
+<meta name="author" content="区域求生主题站">
+<meta property="og:title" content="区域求生：改造校花成母牛机娘">
+<meta property="og:description" content="从角色设定到区域求生攻略，完整解析改造校花成母牛机娘的世界观、装备谱系与社区共创内容。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "区域求生：改造校花成母牛机娘",
+  "url": "https://example.com/",
+  "description": "区域求生主题站，聚焦改造校花成母牛机娘的角色设定、区域求生攻略、剧情解析与社区共创。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "区域求生主题站"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2f9e8f;
+  --accent:#e08a3c;
+  --ink:#152029;
+  --ink-soft:#3d4b57;
+  --muted:#6b7a86;
+  --line:#dfe6ea;
+  --bg:#f3f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,32,41,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(92%,var(--max));margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand);letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e6f1f4;color:var(--brand);text-decoration:none;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  width:13rem;max-width:44vw;padding:.42rem .7rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.15);}
+.hint{font-size:.82rem;color:var(--muted);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#164e63 0%,#1f6f8b 45%,#2f9e8f 100%);
+  color:#eaf6f8;
+  padding:3.2rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.30),transparent 46%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{font-size:2.35rem;line-height:1.32;margin:0 0 .8rem;font-weight:800;letter-spacing:.01em;}
+.hero p.lead{font-size:1.05rem;color:#d4ebef;margin:0 0 1.4rem;}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .7rem;border-radius:999px;font-size:.84rem;color:#e8f6f8;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#1a1206;box-shadow:0 6px 18px rgba(224,138,60,.35);}
+.btn-primary:hover{background:#f0a05a;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf6f8;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;margin-bottom:.8rem;}
+.hero-card p{font-size:.88rem;color:#d8eef2;margin:0;}
+
+/* sections */
+section{padding:2.8rem 0;}
+.section-title{font-size:1.65rem;font-weight:800;margin:0 0 .5rem;color:var(--ink);}
+.section-sub{color:var(--muted);margin:0 0 1.6rem;font-size:.98rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(21,32,41,.13);border-color:#bcd7de;}
+.card h3{font-size:1.12rem;margin:.2rem 0 .55rem;}
+.card p{font-size:.95rem;color:var(--ink-soft);margin:0 0 .8rem;}
+.card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;}
+.card-time{font-size:.8rem;color:var(--muted);letter-spacing:.03em;}
+.badge{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.15rem .55rem;border-radius:999px;
+  background:#e6f1f4;color:var(--brand);margin-right:.4rem;
+}
+.badge-green{background:#e3f4f0;color:#1d7a6c;}
+.badge-orange{background:#fdf0e2;color:#a45c19;}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem;}
+.feature-item{
+  background:#fff;border-radius:var(--radius);padding:1rem;border:1px solid var(--line);text-align:center;
+  transition:border-color .2s,transform .2s;
+}
+.feature-item:hover{border-color:var(--brand);transform:translateY(-3px);}
+.feature-item .num{font-size:1.6rem;font-weight:800;color:var(--brand);display:block;}
+.feature-item .txt{font-size:.88rem;color:var(--muted);}
+
+/* filter tabs */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem .95rem;border-radius:999px;font-size:.9rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand);}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{color:var(--muted);font-size:.95rem;padding:.6rem 0;}
+
+/* interaction buttons */
+.interact{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.6rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f1f5f7;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.32rem .7rem;border-radius:999px;font-size:.84rem;cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#e4f0f3;border-color:var(--brand);color:var(--brand);}
+.icon-btn.active{background:var(--accent);border-color:var(--accent);color:#20140a;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5fafb;}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;font-size:.9rem;}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* quote panel */
+.panel{
+  background:linear-gradient(135deg,#0f3d4e,#1f6f8b);color:#e9f5f7;border-radius:var(--radius);
+  padding:1.8rem;box-shadow:var(--shadow);
+}
+.panel h3{color:#fff;margin-top:0;}
+.panel p{color:#c9e4ea;font-size:.95rem;}
+.panel ul{padding-left:1.1rem;color:#c9e4ea;font-size:.94rem;}
+.panel li{margin-bottom:.45rem;}
+
+/* footer */
+footer{background:#122a34;color:#b9cfd6;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;margin-bottom:1.4rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer a{color:#9fc2cc;}
+footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.85rem;color:#8aa7b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,42,52,.94);color:#eaf6f8;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,33,.62);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:150;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:430px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;font-size:1.15rem;}
+.modal label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-soft);margin:.7rem 0 .3rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:9px;font-size:.92rem;font-family:inherit;
+}
+.modal textarea{min-height:92px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+.btn-plain{background:#eef3f5;color:var(--ink);border-color:var(--line);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:120;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero h1{font-size:2rem;}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{padding:.55rem 0;}
+  .nav-toggle{display:inline-block;}
+  .nav{display:none;width:100%;flex-direction:column;border-top:1px solid var(--line);padding-top:.4rem;}
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .4rem;border-radius:0;border-bottom:1px solid var(--line);}
+  .search-box{width:100%;margin-left:0;order:3;}
+  .search-box input{width:100%;max-width:none;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:1.6rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .section-title{font-size:1.35rem;}
+  section{padding:2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.42rem;}
+  .feature-list{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="返回首页">区域求生<span>·</span>改造校花成母牛机娘</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">主题概览</a>
+      <a href="#roles">机娘谱系</a>
+      <a href="#articles">攻略解析</a>
+      <a href="#zones">区域地图</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">社区入口</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索攻略 / 角色 / 区域" aria-label="站内搜索">
+      <span class="hint" id="searchHint"></span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">区域求生</span>
+          <span class="tag">机娘设定</span>
+          <span class="tag">角色改造</span>
+          <span class="tag">攻略解析</span>
+        </div>
+        <h1>区域求生：改造校花成母牛机娘</h1>
+        <p class="lead">在废墟与封锁线之间，区域求生考验的不只是物资与体力，更是对角色改造逻辑的理解。本站围绕“改造校花成母牛机娘”这一核心设定，拆解改造流程、装备谱系、区域风险与团队协作，帮助每一位生存者建立清晰的行动框架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#articles">查看攻略解析</a>
+          <a class="btn btn-ghost" href="#roles">了解机娘谱系</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/qyqs-jinian/720/440" alt="区域求生机娘改造场景：废墟中完成机娘改装与装备调试">
+        <p>区域求生现场记录：从校花原体到母牛机娘的改造阶段，每一步都对应着不同的生存收益与风险窗口。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap">
+    <h2 class="section-title">主题概览：区域求生为什么要理解机娘改造</h2>
+    <p class="section-sub">从世界观、改造机制到资源收益，先建立整体认知，再进入具体攻略。</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>世界观：封锁区域里的生存秩序</h3>
+        <p>区域求生发生在被临时封锁的旧城区。资源紧张、路线破碎、信息滞后，使个人行动容易陷入被动。机娘化改造作为一种高风险高效率的生存手段，把原本纤细脆弱的校花身体，重构为可负重、可探测、可自愈的复合型平台。理解这一设定的前提，是理解区域求生中“时间即生命”的规则：改装窗口越短，越需要提前准备图纸与替换件。</p>
+        <p>母牛机娘并非单纯的外形变化。她的双角式传感臂负责环境回波，尾状稳定器帮助在塌陷路面上保持平衡，胸腔储能单元则为长时间作业提供续航。这些设计都指向同一个目标：让改造校花成母牛机娘的过程，成为区域求生中最具性价比的一次自我投资。</p>
+      </div>
+      <div class="card">
+        <h3>机制：改造的三个核心阶段</h3>
+        <p>第一阶段是“骨架适配”，将校花原体的轻盈骨骼与轻质合金支架融合，保留灵活性并提升抗冲击能力；第二阶段是“能源嫁接”，接入母牛机娘特有的双循环供能系统，把日常代谢与机械储能并行运行；第三阶段是“意识同步”，通过神经接口把感官回波映射到操作者脑中，实现毫米级的操控精度。</p>
+        <p>三个阶段之间存在明显的成功窗口，错过窗口后改造难度会成倍上升。区域求生的老手通常会在进入任何高风险区块前，先确认自己处于第几阶段，再决定是推进改装还是转入保守路线。</p>
+      </div>
+    </div>
+    <div class="feature-list">
+      <div class="feature-item"><span class="num">3</span><span class="txt">改造核心阶段</span></div>
+      <div class="feature-item"><span class="num">6</span><span class="txt">区域风险等级</span></div>
+      <div class="feature-item"><span class="num">12</span><span class="txt">常用替换部件</span></div>
+      <div class="feature-item"><span class="num">200+</span><span class="txt">社区共创方案</span></div>
+    </div>
+  </section>
+
+  <section id="roles" class="wrap">
+    <h2 class="section-title">机娘谱系：改造校花成母牛机娘的四种形态</h2>
+    <p class="section-sub">不同改造侧重对应不同区域求生的场景需求，按需选择，不必盲目追求高等级。</p>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://picsum.photos/seed/qyqs-role1/640/420" alt="轻型校花机娘形态：轻质合金骨架与基础传感臂">
+        <span class="badge">基础形态</span>
+        <h3>轻装校花机娘</h3>
+        <p>保留校花原体的身形比例，只增加轻质合金骨架与基础传感臂。适合近距离区域求生，负重能力有限，但机动性极强，适合侦察、短途物资搬运与路线探明。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/qyqs-role2/640/420" alt="母牛机娘标准形态：双角式传感臂与胸腔储能单元">
+        <span class="badge badge-green">推荐形态</span>
+        <h3>标准母牛机娘</h3>
+        <p>完整接入双循环供能系统，双角式传感臂可完成远程回波扫描。这个形态是区域求生的主力配置，兼顾续航、负重与环境判断，适合大多数中高风险区块。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/qyqs-role3/640/420" alt="重型母牛机娘：加装尾状稳定器与扩展货舱">
+        <span class="badge badge-orange">进阶形态</span>
+        <h3>重载母牛机娘</h3>
+        <p>在标准形态上追加尾状稳定器与扩展货舱，适合长距离穿越与团队补给。代价是体积增大、转向变慢，对操作者的意识同步精度要求更高。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/qyqs-role4/640/420" alt="静默型机娘：低热信号与光学迷彩涂层">
+        <span class="badge">特殊形态</span>
+        <h3>静默侦察机娘</h3>
+        <p>降低热信号与机械噪音，覆以光学迷彩涂层。它并不追求改造深度，而是追求“不被发现”，适合在夜间或高巡逻密度区域执行前出任务。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/qyqs-role5/640/420" alt="支援型机娘：外接医疗包与物资分配模块">
+        <span class="badge badge-green">团队形态</span>
+        <h3>支援型母牛机娘</h3>
+        <p>以胸腔储能单元为中心，外接医疗包与物资分配模块。单兵战斗力一般，但能显著提高整支队伍的持续作战时间，是区域求生组队的常见选择。</p>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/qyqs-role6/640/420" alt="试验型机娘：多接口兼容与可拆卸传感器阵列">
+        <span class="badge badge-orange">试验形态</span>
+        <h3>试验型接口机娘</h3>
+        <p>保留多接口兼容能力，可随时更换传感器阵列。适用于测试新区域与新路线，但稳定性不足，需要操作者具备较强的临场判断力。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="articles" class="wrap">
+    <h2 class="section-title">攻略解析：从入门到精通的区域求生笔记</h2>
+    <p class="section-sub">按标签筛选，快速找到你关心的改造校花成母牛机娘相关内容。</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="攻略标签筛选">
+      <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+      <button class="tab" data-filter="改造" role="tab" aria-selected="false">改造</button>
+      <button class="tab" data-filter="区域" role="tab" aria-selected="false">区域</button>
+      <button class="tab" data-filter="装备" role="tab" aria-selected="false">装备</button>
+      <button class="tab" data-filter="团队" role="tab" aria-selected="false">团队</button>
+    </div>
+    <div class="grid-3" id="articleList">
+      <article class="card" data-tags="改造 区域">
+        <div class="card-time">2026-11-28 · 玩家手记</div>
+        <span class="badge">改造</span><span class="badge-green badge">区域</span>
+        <h3>新手第一次改造校花成母牛机娘，最容易犯的三个错</h3>
+        <p>很多生存者急于推进骨架适配，却忽略了能源嫁接的预热时间。改造校花成母牛机娘的第一个坑，就是在没有稳定电源的情况下强行同步意识接口，导致回波紊乱。第二个坑是忽略尾状稳定器的重量分布，第三个坑则是低估区域内电磁干扰对传感臂的影响。</p>
+        <p>建议按“骨架—能源—意识”的顺序稳步推进，每完成一步都做一次短途区域求生测试，确认身体反馈正常后再进入下一步。</p>
+        <div class="interact">
+          <button class="icon-btn like-btn" data-count="128">赞 <b>128</b></button>
+          <button class="icon-btn fav-btn">收藏</button>
+          <button class="icon-btn copy-btn" data-url="https://example.com/#articles">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="区域">
+        <div class="card-time">2026-11-22 · 区域观察</div>
+        <span class="badge-green badge">区域</span>
+        <h3>旧城区三号封锁线的求生节奏与补给点分布</h3>
+        <p>三号封锁线是区域求生中典型的高密度区块：街道狭窄、掩体密集、补给点分散。母牛机娘的传感臂在这里优势明显，能在转角处提前发现异常回波。建议把补给点分成主、备、应急三级，主补给点不超过两个，避免贪多导致路线冗长。</p>
+        <p>如果在三号封锁线遇到连续两次回波异常，应立刻退回上一个掩体，而不是继续推进。区域求生的核心从来不是速度，而是可撤退性。</p>
+        <div class="interact">
+          <button class="icon-btn like-btn" data-count="96">赞 <b>96</b></button>
+          <button class="icon-btn fav-btn">收藏</button>
+          <button class="icon-btn copy-btn" data-url="https://example.com/#articles">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="装备 改造">
+        <div class="card-time">2026-11-15 · 装备评测</div>
+        <span class="badge badge-orange">装备</span><span class="badge">改造</span>
+        <h3>胸腔储能单元选型：续航与重量的平衡</h3>
+        <p>腔储能单元决定母牛机娘形态的续航上限，也决定了背部的额外负担。轻型单元适合短途高频任务，标准单元适合大多数区域求生场景，重载单元则更适合团队补给长距离穿越。</p>
+        <p>选择时不要只看标称容量，还要看低温衰减曲线与充放电循环次数。在改造校花成母牛机娘的实际配置中，储能单元与尾状稳定器必须成对评估，否则重心偏移会带来额外的操作负担。</p>
+        <div class="interact">
+          <button class="icon-btn like-btn" data-count="74">赞 <b>74</b></button>
+          <button class="icon-btn fav-btn">收藏</button>
+          <button class="icon-btn copy-btn" data-url="https://example.com/#articles">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="改造">
+        <div class="card-time">2026-11-09 · 设定解析</div>
+        <span class="badge">改造</span>
+        <h3>意识同步的精度从哪来：感官回波映射详解</h3>
+        <p>感官回波映射是改造校花成母牛机娘过程中最抽象、也最关键的一环。它把传感臂采集到的空间信息转译成操作者可以理解的触觉与听觉信号，从而实现“像自己的身体一样”的操控体验。</p>
+        <p>精度提升依赖三个变量：接口贴合度、信号采样率与操作者的适应时长。前两项可以通过规范装配解决，第三项只能靠反复练习。很多生存者在意识同步阶段急于求成，结果反而延长了适应周期。</p>
+        <div class="interact">
+          <button class="icon-btn like-btn" data-count="112">赞 <b>112</b></button>
+          <button class="icon-btn fav-btn">收藏</button>
+          <button class="icon-btn copy-btn" data-url="https://example.com/#articles">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="团队 区域">
+        <div class="card-time">2026-11-02 · 团队协作</div>
+        <span class="badge badge-green">团队</span><span class="badge-green badge">区域</span>
+        <h3>四人小队如何分工：侦察、搬运、支援与指挥</h3>
+        <p>区域求生的团队配置讲究“角色互补”。静默侦察机娘负责前出探路，标准母牛机娘承担主力推进，支援型母牛机娘负责物资分配与伤情处置，指挥位则根据回波信号实时调整路线。</p>
+        <p>队伍规模不宜盲目扩大。四人小队在狭窄街道与废墟内部的通过性最好，决策链条也最短。改造校花成母牛机娘的角色分工，应当以“谁能最先发现风险”为第一原则，而不是“谁改造得最彻底”。</p>
+        <div class="interact">
+          <button class="icon-btn like-btn" data-count="88">赞 <b>88</b></button>
+          <button class="icon-btn fav-btn">收藏</button>
+          <button class="icon-btn copy-btn" data-url="https://example.com/#articles">复制链接</button>
+        </div>
+      </article>
+      <article class="card" data-tags="装备 团队">
+        <div class="card-time">2026-10-26 · 装备评测</div>
+        <span class="badge badge-orange">装备</span><span class="badge-green badge">团队</span>
+        <h3>可拆卸传感器阵列的维护与外挂清单</h3>
+        <p>传感器阵列是机娘感知环境的窗口，属于易损件清单里优先级最高的部分。建议随身携带一套备用阵列与两支适配接口，定期检查防水涂层与固定卡扣。</p>
+        <p>对于改造校花成母牛机娘的团队而言，外挂清单还应包括通用扳手、绝缘胶带、备用储能电芯与简易医疗包。装备不是越多越好，关键是每一件都能在区域求生中对应一个明确的使用场景。</p>
+        <div class="interact">
+          <button class="icon-btn like-btn" data-count="63">赞 <b>63</b></button>
+          <button class="icon-btn fav-btn">收藏</button>
+          <button class="icon-btn copy-btn" data-url="https://example.com/#articles">复制链接</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的攻略，换个标签试试。</p>
+  </section>
+
+  <section id="zones" class="wrap">
+    <h2 class="section-title">区域地图：六大区块的求生要点</h2>
+    <p class="section-sub">按风险等级排列，母牛机娘的配置需要与区块难度匹配。</p>
+    <div class="grid-3">
+      <div class="card">
+        <span class="badge-green badge">低风险</span>
+        <h3>外围缓冲区</h3>
+        <p>地势开阔、掩体稀疏、补给点清晰。适合轻装校花机娘完成日常巡逻，也是新手测试改造效果的理想场地。区域求生中，这里往往是整条路线的起点与退路。</p>
+      </div>
+      <div class="card">
+        <span class="badge-green badge">中风险</span>
+        <h3>旧商区通道</h3>
+        <p>建筑密集、转角众多、回波干扰较强。标准母牛机娘在这里能发挥传感臂优势，但要留意金属门框造成的信号反射，避免把假回波当成真实障碍。</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-orange">中高风险</span>
+        <h3>地下管网段</h3>
+        <p>空间狭窄、湿度高、能见度低。改造校花成母牛机娘时若选配了尾状稳定器，需要确认其收折形态是否通过狭窄管口，否则会拖累行进效率。</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-orange">高风险</span>
+        <h3>高架断桥带</h3>
+        <p>路面破碎、风力扰动大，重心控制成为关键。重载母牛机娘在此处必须降低速度，优先保证稳定，再考虑补给效率。</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-orange">高风险</span>
+        <h3>电磁干扰区</h3>
+        <p>回波信号易被干扰，传感器读数波动剧烈。静默侦察机娘的低功率方案更合适，必要时可切换为纯手动操控模式，依靠地形记忆穿越。</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-orange">极高风险</span>
+        <h3>核心封锁点</h3>
+        <p>巡逻密度高、回收窗口短，单兵几乎不可能完成任务。必须由四人小队协同推进，支援型母牛机娘在后方待命，确保随时可以撤离与补给。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="panel">
+      <h3>社区共创：把你的改造方案写进区域求生手册</h3>
+      <p>每一个稳定的改造方案，都来自无数次失败后的复盘。我们鼓励玩家记录自己的区域求生路线、母牛机娘配置与操作心得，让后来者少走弯路。</p>
+      <ul>
+        <li>提交清晰的改造阶段对照表：骨架适配、能源嫁接、意识同步分别处于什么状态。</li>
+        <li>说明所在区块的风险等级与遇到的主要干扰源。</li>
+        <li>列出实际使用的替换部件与维护周期，方便他人复现与验证。</li>
+        <li>附上至少一次完整的撤退路径，区域求生中“如何退出”比“如何前进”同样重要。</li>
+      </ul>
+      <p style="margin-bottom:0">优秀方案将被收录进本站的攻略解析栏目，并标注投稿者昵称与提交日期。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <h2 class="section-title">常见问题</h2>
+    <p class="section-sub">关于改造校花成母牛机娘与区域求生的高频疑问。</p>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">改造校花成母牛机娘需要多长时间？ <span class="arrow">▼</span></button>
+        <div class="faq-a">完整三个阶段的改造通常需要数个作业周期，具体取决于骨架适配的兼容度与意识同步的适应速度。建议不要压缩阶段间隔，区域求生中的稳定性远比速度重要。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">母牛机娘形态是否会影响操作者的日常行动？ <span class="arrow">▼</span></button>
+        <div class="faq-a">加装部件可以收折，日常行动基本不受影响。但在狭窄空间或需要快速转身的区域，尾状稳定器与扩展货舱会带来额外负担，出发前应做一次收折状态检查。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">区域求生中如何判断该撤离还是继续推进？ <span class="arrow">▼</span></button>
+        <div class="faq-a">一个简单的经验法则是：当回波异常连续出现、补给余量低于三分之一、或撤退路线出现新的阻塞迹象时，应立即撤离。改造校花成母牛机娘的意义在于提高生存概率，而不是强行完成任务。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">轻型与重载形态应该怎么选？ <span class="arrow">▼</span></button>
+        <div class="faq-a">短途侦察与高频机动优先选轻型；长距离穿越与团队补给选重载。绝大多数区域求生场景下，标准母牛机娘形态已经足够，不必为了“看起来更强”而过度加装。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">意识同步阶段感到不适怎么办？ <span class="arrow">▼</span></button>
+        <div class="faq-a">立即降低回波采样率并退出同步状态，待身体反馈稳定后再以更低强度重新接入。不要在高强度同步中勉强坚持，这是改造校花成母牛机娘过程中最常见的风险点。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="wrap">
+    <h2 class="section-title">社区入口</h2>
+    <p class="section-sub">投稿、反馈与交流，都从这里开始。</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>投稿你的区域求生方案</h3>
+        <p>分享你的机娘配置、路线记录与失败复盘。投稿内容经整理后，会进入攻略解析栏目并标注来源。</p>
+        <button class="btn btn-primary" id="openSubmit">打开投稿入口</button>
+      </div>
+      <div class="card">
+        <h3>反馈与纠错</h3>
+        <p>发现攻略中的描述与你的区域求生经验不符？欢迎提交反馈，我们会结合多方记录进行核实与更新。</p>
+        <button class="btn btn-ghost" id="openReport" style="background:#eef3f5;color:var(--ink);border-color:var(--line)">提交反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>区域求生：改造校花成母牛机娘</h4>
+        <p style="font-size:.9rem;margin:0">聚焦区域求生设定解析、机娘改造方案与社区共创，提供可复用的路线记录与装备清单，帮助生存者建立稳健的行动框架。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <p style="margin:0;line-height:2"><a href="#about">主题概览</a><br><a href="#roles">机娘谱系</a><br><a href="#articles">攻略解析</a><br><a href="#zones">区域地图</a></p>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <p style="margin:0;line-height:2"><a href="#join">投稿入口</a><br><a href="#faq">常见问题</a><br><a href="#top">回到顶部</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 区域求生主题站 · 更新于 2026-12-03</span>
+      <span>内容为玩家共创与设定解析，欢迎理性交流。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">投稿你的区域求生方案</h3>
+    <label for="subName">昵称</label>
+    <input id="subName" type="text" placeholder="例如：封锁线观察者">
+    <label for="subText">方案简述</label>
+    <textarea id="subText" placeholder="写下你的改造阶段、路线记录与复盘要点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-plain" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">提交反馈</h3>
+    <label for="reportText">反馈内容</label>
+    <textarea id="reportText" placeholder="请描述你发现的问题或建议"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-plain" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" id="reportConfirm">发送反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      var liked=btn.classList.toggle('active');
+      b.textContent=liked?n+1:n;
+      showToast(liked?'已点赞':'已取消点赞');
+    });
+  });
+
+  // favorite
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // copy link
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('链接已复制');
+      }
+    });
+  });
+
+  // tabs filter
+  var tabs=document.querySelectorAll('#tabs .tab');
+  var cards=document.querySelectorAll('#articleList .card');
+  var emptyTip=document.getElementById('emptyTip');
+  function applyFilter(filter){
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var match=filter==='all'||tags.indexOf(filter)>-1;
+      card.style.display=match?'':'none';
+      if(match){shown++;}
+    });
+    emptyTip.hidden=shown>0;
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');t.setAttribute('aria-selected','false');});
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      applyFilter(tab.getAttribute('data-filter'));
+    });
+  });
+
+  // search
+  var search=document.getElementById('siteSearch');
+  var hint=document.getElementById('searchHint');
+  search.addEventListener('input',function(){
+    var q=search.value.trim().toLowerCase();
+    if(!q){hint.textContent='';applyFilter('all');return;}
+    var targets=document.querySelectorAll('main h3, main .card p, .faq-q');
+    var found=0;
+    targets.forEach(function(el){
+      if(el.textContent.toLowerCase().indexOf(q)>-1){found++;}
+    });
+    hint.textContent=found>0?'相关内容 '+found+' 处':'未找到相关内容';
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      itemsClose(item);
+    });
+  });
+  function itemsClose(item){
+    item.classList.toggle('open');
+  }
+
+  // modals
+  function openModal(id){
+    var m=document.getElementById(id);
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(id){
+    var m=document.getElementById(id);
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal('submitModal');});
+  document.getElementById('openReport').addEventListener('click',function(){openModal('reportModal');});
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){closeModal(btn.getAttribute('data-close'));});
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click',function(e){if(e.target===mask){closeModal(mask.id);}});
+  });
+  document.getElementById('submitConfirm').addEventListener('click',function(){
+    closeModal('submitModal');
+    showToast('投稿已提交，感谢共建');
+  });
+  document.getElementById('reportConfirm').addEventListener('click',function(){
+    closeModal('reportModal');
+    showToast('反馈已发送');
+  });
+
+  // to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>400);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
